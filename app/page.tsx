@@ -299,7 +299,9 @@ export default function Page() {
             <p style={{ margin: "12px 0 0 0", fontSize: "12px" }}>
               <a href="/privacy" target="_blank" rel="noopener noreferrer" style={{ color: "#64748b", textDecoration: "none", marginRight: "12px" }}>Privacy</a>
               <span style={{ color: "#cbd5e1" }}>·</span>
-              <a href="/terms" target="_blank" rel="noopener noreferrer" style={{ color: "#64748b", textDecoration: "none", marginLeft: "12px" }}>Terms</a>
+              <a href="/terms" target="_blank" rel="noopener noreferrer" style={{ color: "#64748b", textDecoration: "none", marginLeft: "12px", marginRight: "12px" }}>Terms</a>
+              <span style={{ color: "#cbd5e1" }}>·</span>
+              <a href="/terms#sms" target="_blank" rel="noopener noreferrer" style={{ color: "#64748b", textDecoration: "none", marginLeft: "12px" }}>SMS Terms</a>
             </p>
           </div>
         </footer>
