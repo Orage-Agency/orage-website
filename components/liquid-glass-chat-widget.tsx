@@ -605,7 +605,10 @@ export function LiquidGlassChatWidget() {
             fontFamily: "var(--font-main)", fontSize: "10px", color: "rgba(200,180,140,0.55)", letterSpacing: "0.02em",
             textAlign: "center",
           }}>
-            AI · messages stored. <a href="/privacy" target="_blank" rel="noopener noreferrer" style={{ color: "rgba(200,180,140,0.85)", textDecoration: "underline", textUnderlineOffset: "2px" }}>Privacy</a>
+            AI · messages stored. If you share your mobile number, you agree to texts from Orage AI Agency about your request and bookings. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase.{" "}
+            <a href="/privacy" target="_blank" rel="noopener noreferrer" style={{ color: "rgba(200,180,140,0.85)", textDecoration: "underline", textUnderlineOffset: "2px" }}>Privacy</a>
+            {" · "}
+            <a href="/terms#sms" target="_blank" rel="noopener noreferrer" style={{ color: "rgba(200,180,140,0.85)", textDecoration: "underline", textUnderlineOffset: "2px" }}>SMS Terms</a>
           </div>
         </div>
       )}
