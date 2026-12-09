@@ -37,13 +37,12 @@ export default function TermsPage() {
           <li><strong>Program:</strong> Orage AI Agency text messages.</li>
           <li><strong>What you receive:</strong> replies to your inquiry; booking confirmations, reminders and reschedule notices for your sessions; and, if you are a client, project and service updates. Marketing or promotional texts are sent only if you separately agree to receive them.</li>
           <li><strong>How you join:</strong> by entering your mobile number on our website, in a booking form or in a chat with Stacy and agreeing to receive texts, or by texting us first.</li>
-          <li><strong>Message frequency varies.</strong> Most people receive no more than 8 messages per month.</li>
-          <li><strong>Message and data rates may apply.</strong> Check your mobile plan for details.</li>
-          <li><strong>To stop:</strong> reply <strong>STOP</strong> to any message (END, CANCEL, UNSUBSCRIBE, QUIT and similar words also work). You will receive one confirmation and then no more texts unless you join again. You may also opt out by any reasonable means, such as emailing team@orage.agency, and we will honor it promptly and within 10 business days at the latest.</li>
+          <li><strong>Message frequency varies.</strong></li>
+          <li><strong>Message and data rates may apply.</strong></li>
+          <li><strong>To stop:</strong> reply <strong>STOP</strong> to any message (END, CANCEL, UNSUBSCRIBE, QUIT and similar words also work). You will receive one confirmation and then no more texts unless you join again. You may also opt out by any reasonable means, such as emailing team@orage.agency, and we will honor it promptly.</li>
           <li><strong>For help:</strong> reply <strong>HELP</strong> to any message or email <a href="mailto:team@orage.agency" style={link}>team@orage.agency</a>.</li>
           <li><strong>Consent is not a condition of purchase.</strong></li>
           <li><strong>Carriers</strong> are not liable for delayed or undelivered messages.</li>
-          <li><strong>Timing:</strong> we send texts between 8:00 a.m. and 8:00 p.m. in your local time, unless you ask us to text you outside those hours.</li>
           <li><strong>Privacy:</strong> we never share your mobile number or text-message consent with third parties or affiliates for marketing. See the <a href="/privacy#sms" style={link}>text-message section of our Privacy Policy</a>.</li>
         </ul>
       </div>

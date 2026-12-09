@@ -68,9 +68,9 @@ export default function PrivacyPage() {
       <h2 id="sms" style={h2}>4. Text messages (SMS)</h2>
       <p style={p}>If you give us your mobile number and agree to receive texts, Orage AI Agency may text you about your inquiry, your bookings (confirmations, reminders and reschedule notices) and, if you are a client, your projects. We send marketing texts only if you separately agree to receive them.</p>
       <ul style={ul}>
-        <li><strong>Message frequency varies.</strong> Most people receive no more than 8 messages per month.</li>
+        <li><strong>Message frequency varies.</strong></li>
         <li><strong>Message and data rates may apply.</strong></li>
-        <li><strong>Opt out:</strong> reply <strong>STOP</strong> to any message (STOP, END, CANCEL, UNSUBSCRIBE, QUIT and similar words also work). You will receive one confirmation and no further texts. You can also opt out by emailing <a href="mailto:team@orage.agency?subject=Stop%20texts" style={link}>team@orage.agency</a> or telling our team, and we will honor it promptly and within 10 business days at the latest.</li>
+        <li><strong>Opt out:</strong> reply <strong>STOP</strong> to any message (STOP, END, CANCEL, UNSUBSCRIBE, QUIT and similar words also work). You will receive one confirmation and no further texts. You can also opt out by emailing <a href="mailto:team@orage.agency?subject=Stop%20texts" style={link}>team@orage.agency</a> or telling our team, and we will honor it promptly.</li>
         <li><strong>Help:</strong> reply <strong>HELP</strong> to any message or email <a href="mailto:team@orage.agency" style={link}>team@orage.agency</a>.</li>
         <li>Agreeing to receive texts is not a condition of any purchase.</li>
         <li>Carriers are not liable for delayed or undelivered messages.</li>
@@ -81,7 +81,7 @@ export default function PrivacyPage() {
       <p style={p}>Full text-message terms are in our <a href="/terms#sms" style={link}>Terms of Service</a>.</p>
 
       <h2 id="connectors" style={h2}>5. Orage connectors for AI assistants (ChatGPT, Claude and others)</h2>
-      <p style={p}>Orage offers connectors, built on the Model Context Protocol (MCP), that let you use Orage tools from AI assistants such as ChatGPT and Claude.</p>
+      <p style={p}>Orage offers connectors, built on the Model Context Protocol (MCP), that let you use Orage tools, including Scout, from AI assistants such as ChatGPT and Claude. The Scout connector is also described in the <a href="/scout/privacy#connector" style={link}>Scout privacy policy</a>.</p>
       <ul style={ul}>
         <li><strong>What we receive:</strong> only the information the AI assistant sends to an Orage tool when you ask it to use that tool (the tool inputs), plus the sign-in details described above. We do not receive your other conversations or your full chat history.</li>
         <li><strong>What we send back:</strong> only the data that answers your request.</li>

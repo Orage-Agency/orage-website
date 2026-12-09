@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Scout by Orage — Privacy Policy",
-  description: "How the Scout by Orage iPhone and Apple Watch app handles your data.",
+  description: "How Scout by Orage handles your data in the Scout apps and in the Scout connector for ChatGPT, Claude and other AI assistants.",
   alternates: { canonical: "/scout/privacy" },
 }
 
@@ -15,10 +15,10 @@ export default function ScoutPrivacyPage() {
   return (
     <main style={{ maxWidth: "780px", margin: "0 auto", padding: "80px 24px 120px", color: "#1a1a1a", fontFamily: "var(--font-main)", lineHeight: 1.65 }}>
       <h1 style={{ fontSize: "32px", fontWeight: 800, letterSpacing: "0.01em", marginBottom: "8px" }}>Scout by Orage — Privacy Policy</h1>
-      <p style={{ color: "#64748b", fontSize: "13px", marginBottom: "40px" }}>Last updated: October 20, 2026</p>
+      <p style={{ color: "#64748b", fontSize: "13px", marginBottom: "40px" }}>Last updated: December 9, 2026</p>
 
       <section style={{ marginBottom: "32px" }}>
-        <p>This policy explains what the Scout by Orage app for iPhone and Apple Watch does with your data, why, and what you can do about it.</p>
+        <p>This policy explains what Scout by Orage does with your data, why, and what you can do about it. It covers the Scout apps (iPhone, Apple Watch, desktop and web at scout.orage.agency) and the Scout connector you can add to AI assistants such as ChatGPT and Claude.</p>
       </section>
 
       <h2 style={h2}>1. Who we are</h2>
@@ -48,7 +48,19 @@ export default function ScoutPrivacyPage() {
       </ul>
       <p style={p}>Your company's admin can decide which AI providers each person can use. Scout asks for your permission in the app before your first message is sent to AI.</p>
 
-      <h2 style={h2}>5. How we use your data</h2>
+      <h2 id="connector" style={{ ...h2, scrollMarginTop: "24px" }}>5. Scout in ChatGPT, Claude and other AI assistants</h2>
+      <p style={p}>You can connect Scout to an AI assistant such as ChatGPT or Claude through the Scout connector (an MCP server). Then you can ask the assistant to list your agents, give an agent a task, check on a task, read a Scout conversation, or use the apps you connected in Scout.</p>
+      <ul style={ul}>
+        <li><strong>Sign-in and permissions</strong> — you connect by signing in to your Scout account (OAuth). You see the permissions the connector asks for before you approve them. The assistant never receives your Scout password.</li>
+        <li><strong>What Scout receives</strong> — only what the assistant sends to a Scout tool when you ask it to use Scout, such as the text of a task, a conversation or task ID, or the details of an app action. Scout does not receive or read your other chats, your assistant's memory, or files you did not send to a Scout tool.</li>
+        <li><strong>What Scout sends back</strong> — only the result of that request, such as your agents, a task's status, an agent's reply, or the data an app action returns.</li>
+        <li><strong>Connected apps</strong> — app actions run through the accounts you connected in Scout, under your permissions. Actions that change something, like sending an email or a message, are labeled as such, and the assistant asks you to confirm before they run.</li>
+        <li><strong>What is stored</strong> — a task you give an agent through the connector is saved as a Scout conversation in your account, just like a task you start in the app, and is kept as described in section 8. Technical records of connector requests (time, tool and result status) are kept for security and troubleshooting for up to 90 days.</li>
+        <li><strong>Your control</strong> — you can disconnect Scout at any time in your assistant's settings. Disconnecting revokes the connector's access. You can delete conversations and your account as described in section 10.</li>
+      </ul>
+      <p style={p}>We do not use data from the connector for advertising, to build profiles about you, or to train AI models. Do not send payment card numbers, government ID numbers, health information or passwords through the connector. The AI assistant handles your conversation under its own privacy policy. Scout is not affiliated with or endorsed by OpenAI or Anthropic.</p>
+
+      <h2 style={h2}>6. How we use your data</h2>
       <ul style={ul}>
         <li>To sign you in and run Scout: send your messages to your agents, show their answers, and keep your chats, agents and settings in sync across your devices.</li>
         <li>To show usage and cost to you and your company's admins.</li>
@@ -56,7 +68,7 @@ export default function ScoutPrivacyPage() {
         <li>We do <strong>not</strong> show ads, track you across other apps or websites, or sell your data.</li>
       </ul>
 
-      <h2 style={h2}>6. Who we share it with</h2>
+      <h2 style={h2}>7. Who we share it with</h2>
       <p style={p}>Only with the service providers we need to run Scout:</p>
       <ul style={ul}>
         <li>Hosting and infrastructure providers that run Scout HQ and store its data.</li>
@@ -66,22 +78,22 @@ export default function ScoutPrivacyPage() {
       <p style={p}>People in your own company can see what is shared in your company's workspace, such as sessions you share and things you teach an agent. We may also share data if the law requires it.</p>
       <p style={p}>Scout's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer" style={link}>Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
-      <h2 style={h2}>7. Retention</h2>
+      <h2 style={h2}>8. Retention</h2>
       <p style={p}>We keep your account data and content while your account is active. You can clear a chat's history in the app, and your company's admins can remove members and taught entries. When you delete your account, we delete your account and the personal data linked to it within 30 days, unless the law requires us to keep something longer. Content you shared with your company's workspace may stay with that workspace until your company's admin removes it.</p>
 
-      <h2 style={h2}>8. Security</h2>
+      <h2 style={h2}>9. Security</h2>
       <p style={p}>The app talks to Scout HQ over encrypted connections (HTTPS). Your sign-in is kept in your device's Keychain. Inside your company, access is limited by the roles your admin sets. No system is perfectly secure, but we work to protect your data.</p>
 
-      <h2 style={h2}>9. Your rights and account deletion</h2>
+      <h2 style={h2}>10. Your rights and account deletion</h2>
       <p style={p}>You can ask us to access, correct or delete the data we hold about you. You can delete your account in the app: Profile &amp; Settings &gt; Delete account &gt; Delete my account. You can also email <a href="mailto:team@orage.agency" style={link}>team@orage.agency</a> from the email on your account, and we will respond within 30 days.</p>
 
-      <h2 style={h2}>10. Children</h2>
+      <h2 style={h2}>11. Children</h2>
       <p style={p}>Scout is a business tool. It is not for children under 13. If you believe a child has given us data, contact us and we will delete it.</p>
 
-      <h2 style={h2}>11. Changes</h2>
+      <h2 style={h2}>12. Changes</h2>
       <p style={p}>If we change this policy, we will update the date above. If the change is important, we will also tell you in the app or by email.</p>
 
-      <h2 style={h2}>12. Contact</h2>
+      <h2 style={h2}>13. Contact</h2>
       <p>Orage AI Agency LLC · Oklahoma · <a href="mailto:team@orage.agency" style={link}>team@orage.agency</a></p>
 
       <p style={{ marginTop: "48px" }}>
